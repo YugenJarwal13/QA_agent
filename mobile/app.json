@@ -1,0 +1,62 @@
+{
+  "expo": {
+    "name": "QA Agent",
+    "slug": "qa-agent",
+    "scheme": "qaagent",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "backgroundColor": "#10131B",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "dev.qaagent.mobile",
+      "infoPlist": {
+        "NSAppTransportSecurity": {
+          "NSAllowsLocalNetworking": true
+        },
+        "NSLocalNetworkUsageDescription": "QA Agent connects to your QA Agent server on the local network to start and monitor test runs."
+      }
+    },
+    "android": {
+      "package": "dev.qaagent.mobile",
+      "adaptiveIcon": {
+        "backgroundColor": "#151A26",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 96,
+          "resizeMode": "contain",
+          "backgroundColor": "#F7F8FA",
+          "dark": {
+            "image": "./assets/splash-icon.png",
+            "backgroundColor": "#10131B"
+          }
+        }
+      ],
+      "expo-secure-store",
+      "expo-image",
+      "expo-web-browser",
+      [
+        "expo-build-properties",
+        {
+          "android": {
+            "usesCleartextTraffic": true
+          }
+        }
+      ]
+    ]
+  }
+}
